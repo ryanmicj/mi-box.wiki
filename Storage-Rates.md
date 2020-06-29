@@ -1,5 +1,3 @@
-# Serviced Postal Codes
-
 It is possible to query this report and get ALL Service Types, but it should be queried per-dealer to avoid lengthy operations that return more data than neccesary.
 
 ## Sample Url<br>
