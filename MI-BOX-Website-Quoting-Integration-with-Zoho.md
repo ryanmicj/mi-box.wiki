@@ -35,27 +35,27 @@ This report will be used to fetch data on the types of services offered and whet
 * Report Name: All_Service_Type_Report
 * Required Criteria: Dealer_Lookup.Company_Name="dealerName" %26%26 Availability="Active"
 
-### Storage Rates
+### [Storage Rates](https://github.com/ryanmicj/mi-box/wiki/Storage-Rates)
 This report will be used to fetch data describing the rates for each of the various storage options offered by the specific dealer.  This report should be queried per-dealer.
 * Report Name: All_Storage_Rates_Report
 * Required Criteria: Dealer_Lookup.Company_Name="dealerName"
 
-### Storage Locations
+### [Storage Locations](https://github.com/ryanmicj/mi-box/wiki/Storage-Locations)
 This report will be used to fetch the lcoations at which a Customer can request to have their MI-BOX stored.  This report should be queried per-dealer.
 * Report Name: All_Storage_Location_Options_Report
 * Required Criteria: Dealer_Lookup.Company_Name="dealerName"
 
-### Promotional Discounts
+### [Promotional Discounts](https://github.com/ryanmicj/mi-box/wiki/Promotional-Discounts)
 This report will be used to fetch current discounts being offered by the dealer. This report should be queried per-dealer.
 * Report Name: All_Promotional_Discounts_Report
 * Required Criteria: Dealer_Lookup.Company_Name="dealerName" %26%26 Is_Available="Yes"
 
-### Postal Zones Pricing
+### [Postal Zones Pricing](https://github.com/ryanmicj/mi-box/wiki/Postal-Zone-Pricing)
 This report will be used to fetch the pricing data used to compute quote data for the serviced postal code being used for the current quote.  The postal zone is returned as part of the payload for the Serviced Postal Codes report. This report should be queried per-dealer.
 * Report Name: All_Postal_Zones_Pricing_Report
 * Required Criteria: Dealer_Lookup.Company_Name="dealerName" %26%26 Postal_Zone_Name="postalZone"
 
-### Add Ons
+### [Add Ons](https://github.com/ryanmicj/mi-box/wiki/Additional-Items)
 This report will be used to fetch the lsit of available "Add-Ons" - items that may be added to a quote such as locks or padding blankets. This report should be queried per-dealer.
 * Report Name: All_Add_Ons
 * Required Criteria: Dealer_Lookup.Company_Name="dealerName"
