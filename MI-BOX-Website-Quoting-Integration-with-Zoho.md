@@ -25,7 +25,7 @@ The basic URL used to interact with Zoho has the following form:<br>
 
 There are several reports that will be used in the generation of Quote data.  For each of these reports, the source data will reside in Zoho and will NOT be updated via the MI-BOX website, meaning that the data only needs to be read periodically to update the website cache.
 
-### Serviced Postal Codes
+### [Serviced Postal Codes](https://github.com/ryanmicj/mi-box/wiki/Serviced-Postal-Codes)
 This report will be used to fetch data on which MI-BOX dealers service a specific Postal Code.  Using this data, a customer can determine which Dealer better suits their needs.
 * Report Name: All_Serviced_Postal_Codes_Report
 * Required Criteria: Postal_Code_Text="postalCodeValue"
