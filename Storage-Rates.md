@@ -1,7 +1,7 @@
 It is possible to query this report and get ALL Service Types, but it should be queried per-dealer to avoid lengthy operations that return more data than neccesary.
 
 ## Sample Url<br>
-`https://creator.zoho.com/api/json/fergie2-webquote-test/view/All_Storage_Rates_Report?authtoken=4157d4c5cc19e4e6d65091d00d0332f1&scope=creatorapi&zc_ownername=brianborn11&raw=true&criteria=Dealer_Lookup.Company_Name="MI-BOX NWI"`
+`https://creator.zoho.com/api/json/fergie2-webquote-test/view/All_Storage_Rates_Report?authtoken=authToken&scope=creatorapi&zc_ownername=brianborn11&raw=true&criteria=Dealer_Lookup.Company_Name="MI-BOX NWI"`
 
 ## Important Fields
 The following fields included in this report are particularly important or useful:
