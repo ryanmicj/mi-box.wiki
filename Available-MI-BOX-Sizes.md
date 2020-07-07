@@ -1,6 +1,6 @@
 
 ## Sample Url<br>
-`https://creator.zoho.com/api/json/fergie2-webquote-test/view/Available_MI_BOX_Sizes_Report?authtoken=authToken&scope=creatorapi&zc_ownername=brianborn11&raw=true&criteria=Dealer_Lookup.Company_Name="MI-BOX NWI"`
+`https://creator.zoho.com/api/json/fergie2-webquote-test/view/All_Available_MI_BOX_Sizes_Report?authtoken=authToken&scope=creatorapi&zc_ownername=brianborn11&raw=true&criteria=Dealer_Lookup.Company_Name="MI-BOX NWI"`
 
 ## Important Fields
 The following fields included in this report are particularly important or useful:
