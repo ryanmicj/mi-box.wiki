@@ -4,6 +4,7 @@ The root quote data.
 <table>
 <tr><th>Field Name</th><th>Field Type</th><th>Source Report</th></tr>
 <tr><td>Dealer_Lookup</td><td>String</td><td>Serviced Postal Codes</td></tr>
+<tr><td>Quote_Status</td><td>String</td><td>Should always be "Follow Up" for web quotes</td></tr>
 <tr><td>Get_Pricing_For_Service_Type_lookup</td><td>String</td><td>Service Types</td></tr>
 <tr><td>Starting_Delivery_Serviced_Postal_Code</td><td>String</td><td>Serviced Postal Codes</td></tr>
 <tr><td>Destination_Serviced_Postal_Code</td><td>String</td><td>Serviced Postal Codes</td></tr>
