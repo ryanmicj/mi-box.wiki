@@ -32,6 +32,11 @@ This report will be used to fetch data on which MI-BOX dealers service a specifi
 * Report Name: All_Serviced_Postal_Codes_Report
 * Required Criteria: Postal_Code_Text="postalCodeValue"
 
+### [Available MI-BOX Sizes](https://github.com/ryanmicj/mi-box/wiki/Available-MI-BOX-Sizes)
+This report will be used to fetch data on the box sizes offered by each dealer.
+* Report Name: Available_MI_BOX_Sizes_Report
+* Required Criteria: Dealer_Lookup.Company_Name="dealerName"
+
 ### [Service Types](https://github.com/ryanmicj/mi-box/wiki/Service-Types)
 This report will be used to fetch data on the types of services offered and whether they are actively available or not.  This report should be queried per-dealer
 * Report Name: All_Service_Type_Report
