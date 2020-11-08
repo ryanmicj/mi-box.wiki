@@ -1,3 +1,4 @@
+# DEPRECATED - Please see [MI-BOX Website Quoting Integration with Zoho v2 APIs](https://github.com/ryanmicj/mi-box/wiki/MI-BOX-Website-Quoting-Integration-with-Zoho-v2-APIs)
 # MI-BOX Quoting System Updates
 
 The goal of this collaboration is to update the MI-BOX website quoting system to draw dealer data required for quoting orders from the MI-BOX Zoho backend (Fergie 2.0), and then push the generated quote records back into the Zoho backend system, where it can easily be accessed by MI-BOX Dealers and Agents.  Generated Quote records should also be retrievable and updateable by the customer that originally generated the quote.
